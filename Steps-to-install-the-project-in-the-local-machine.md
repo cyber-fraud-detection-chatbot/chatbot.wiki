@@ -30,7 +30,7 @@ At the prompt type something like "What is the capital of America?" and see if y
 
 7. Finally, run the following pip commands to make sure everything is set up on your machine:
 
-**pip install llama-index
+**pip install llama-index**
 
 **pip install llama-index qdrant_client torch transformers**
 
