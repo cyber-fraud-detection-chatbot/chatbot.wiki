@@ -13,24 +13,24 @@ Since installation depends on your machine, please head over to the following li
 The step is quite simple. The above link will allow you to download docker. Install it, and you're done!
 
 2. Once done, run the following command to start a docker container for Qdrant:
-docker run -p 6333:6333 -p 6334:6334 \
-    -v $(pwd)/qdrant_storage:/qdrant/storage:z \
-    qdrant/qdrant
 
-4. Next, if you head over to this link [http://localhost:6333/dashboard](http://localhost:6333/dashboard?ref=dailydoseofds.com), you can access the Qdrant Dashboard:
+**docker run -p 6333:6333 -p 6334:6334 -v $(pwd)/qdrant_storage:/qdrant/storage:z qdrant/qdrant**
+
+3. Next, if you head over to this link [http://localhost:6333/dashboard](http://localhost:6333/dashboard), you can access the Qdrant Dashboard. If you are able to see the dashboard means that you have been able to run QDrant successfully in your local machine.
 
 5. Lastly, Ollama provides a platform to run LLMs locally, giving you control over your data and model usage.
 
-6. Go to [Ollama.com](https://ollama.com/?ref=dailydoseofds.com), select your operating system, and follow the instructions.
-If you are using Linux, you can run the following command:
-curl -fsSL https://ollama.com/install.sh | sh
+6. Go to [Ollama.com](https://ollama.com), select your operating system, and follow the instructions.
 
 7. To verify if Ollama is working fine, run the following command
+
 ollama run llama3.2:1b
 
 At the prompt type something like "What is the capital of America?" and see if you are able to get a response
 
 8. Finally, run the following pip commands to make sure everything is set up on your machine:
+**pip install llama-index
+
 **pip install llama-index qdrant_client torch transformers**
 
 **pip install llama-index-embeddings-huggingface**
@@ -39,6 +39,6 @@ At the prompt type something like "What is the capital of America?" and see if y
 
 **pip install llama-index-vector-stores-qdrant**
 
-9. Launch the Jupyter notebook
+9. Launch the Jupyter notebook in a safe environment in Mac and through Anaconda in Windows
 
 10. Run the commands in project.ipynb
