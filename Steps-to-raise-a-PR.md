@@ -1,22 +1,24 @@
 I'll help you with the steps to fork, clone and set upstream for your GitHub repository. Since I can't access the URL directly, I'll provide the general steps using your repository name.
 
-First, fork the repository:
+**First, fork the repository:**
 
 Go to https://github.com/cyber-fraud-detection-chatbot/chatbot in your browser
-Click the "Fork" button in the top-right corner
+
+**Click the "Fork" button in the top-right corner**
+
 This will create a copy in your GitHub account: https://github.com/YOUR_USERNAME/chatbot
 
 
-Clone your forked repository locally:
+**Clone your forked repository locally:**
 
-bashCopygit clone https://github.com/YOUR_USERNAME/chatbot
+git clone https://github.com/YOUR_USERNAME/chatbot
 cd chatbot
 
-Add the original repository as upstream:
+**Add the original repository as upstream**
 
-bashCopygit remote add upstream https://github.com/cyber-fraud-detection-chatbot/chatbot
+git remote add upstream https://github.com/cyber-fraud-detection-chatbot/chatbot
 
-Verify your remotes:
+**Verify your remotes**
 
 bashCopygit remote -v
 You should see something like:
